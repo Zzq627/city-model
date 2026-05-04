@@ -1,0 +1,12 @@
+# Blender 自动备份
+*.blend1
+*.blend2
+
+# Python
+__pycache__/
+*.pyc
+
+# 渲染输出（大文件，可选）
+*.png
+*.jpg
+*.exr
